@@ -13,15 +13,6 @@
     "tooltip-format": "Open the power menu",
     "on-click": "$HOME/.config/waybar/scripts/power_menu.py"
   },
-  "sway/window": {
-    "rewrite": {
-      "(.*) — Mozilla Firefox": "$1",
-      "(.*) — Glide Browser": "$1",
-      "(.*) - Google Chrome": "$1",
-      "(.*) - Cursor": "$1"
-    },
-    "separate-outputs": true
-  },
   "sway/workspaces": {
     "on-click": "activate",
     "all-outputs": true,
