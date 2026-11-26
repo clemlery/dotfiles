@@ -31,8 +31,8 @@ DNF_PACKAGES=(
   sway swaybg swayidle swaylock waybar mako
   # Terminal & lanceurs
   wofi rofi-wayland wmenu
-  # Captures & sélection
-  grim slurp
+  # Captures & sélection (+ presse-papier pour les captures)
+  grim slurp wl-clipboard
   # Audio (PipeWire) & médias
   wireplumber pipewire pipewire-pulseaudio playerctl cava
   # Matériel / système
