@@ -80,9 +80,8 @@ La barre est découpée en 3 fichiers :
 | Position | Module | Rôle |
 |----------|--------|------|
 | Gauche | `custom/appmenu` | Bouton power menu (`power_menu.py`) |
-| Gauche | `sway/window` | Titre de la fenêtre active (avec rewrite pour Firefox, Chrome, Cursor) |
 | Gauche | `custom/spotify` | Lecteur Spotify : cover art (bg-image CSS), titre, artiste, visualizer ASCII ; nécessite `spotify_credentials` |
-| Centre | `sway/workspaces` | Workspaces sway (clic pour activer) |
+| Centre | `sway/workspaces` | Workspaces sway (clic pour activer) ; actif = pastille `rose`, visible ailleurs = chiffre `rose`, urgent = pastille `peach` |
 | Droite | `group/hardware` | Groupe regroupant CPU + température + batterie |
 | Droite | `network` | Wi-Fi / Ethernet avec tooltip détaillé ; clic → nmtui |
 | Droite | `wireplumber` | Volume audio PipeWire ; clic → alsamixer |

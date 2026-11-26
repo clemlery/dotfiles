@@ -68,16 +68,6 @@ tooltip {
   border-radius: 8px;
 }
 
-window#waybar.empty #window {
-  background-color: transparent;
-}
-
-#window {
-  margin-right: 8px;
-  color: @lilac;
-  text-shadow: 0px 0px 4px @rose, 0px 0px 10px @magenta;
-}
-
 #workspaces button {
   padding: 0 4px;
 }
@@ -126,6 +116,30 @@ window#waybar.empty #window {
 
 #workspaces button:last-child {
   margin-right: 0;
+}
+
+/* Workspace actif : pastille rose, chiffre sombre */
+#workspaces button.focused {
+  background-color: @activeBg;
+  color: @activeFg;
+  border-radius: 999px;
+  text-shadow: none;
+  box-shadow: 0px 0px 6px 1px @rose;
+}
+
+#workspaces button.focused label {
+  color: @activeFg;
+}
+
+/* Workspace visible sur un autre écran (non focus) */
+#workspaces button.visible:not(.focused) {
+  color: @rose;
+}
+
+#workspaces button.urgent {
+  background-color: @peach;
+  color: @activeFg;
+  border-radius: 999px;
 }
 
 #taskbar {
