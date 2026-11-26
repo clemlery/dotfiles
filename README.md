@@ -70,7 +70,8 @@ dotfiles/
 │   └── scripts/
 │       ├── wallpaper-picker.sh    # sélecteur de fond par écran (rofi + swww)
 │       ├── wallpaper-restore.sh   # rejoue les fonds au démarrage de session
-│       └── settings-panel.sh      # ouvre nwg-displays / blueman-manager
+│       ├── settings-panel.sh      # ouvre nwg-displays / blueman-manager
+│       └── screenshot.sh          # capture zone/fenêtre (slurp) ou écran focus (grim)
 │
 ├── waybar/.config/waybar/     # barre de statut
 │   ├── config.jsonc           # layout global + positions des modules
@@ -211,7 +212,8 @@ En **mode resize** : `h/j/k/l` ou les flèches redimensionnent par pas de 10px ;
 | `XF86AudioMute` | Couper / rétablir le son |
 | `XF86AudioMicMute` | Couper / rétablir le micro |
 | `XF86MonBrightnessUp` / `Down` | Luminosité +5 % / −5 % (brightnessctl) |
-| `Impr. écran` (`Print`) | Capture d'écran (grim) |
+| `Impr. écran` (`Print`) | Capture d'une zone : glisser = zone libre, clic = fenêtre, Échap = annuler (grim + slurp) |
+| `Shift + Impr. écran` | Capture de l'écran focus uniquement |
 
 > Les touches média sont `--locked` : elles fonctionnent même écran verrouillé.
 

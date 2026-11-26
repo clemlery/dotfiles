@@ -13,7 +13,8 @@ cohérent, versionné et reproductible, sur le thème d'un coucher de soleil syn
 - **Lanceur** : rofi (`rofi -show drun`, thème Crépuscule rose avec icônes Papirus)
 - **Audio** : pactl (PipeWire)
 - **Rétroéclairage** : brightnessctl
-- **Captures** : grim (+ slurp pour la sélection)
+- **Captures** : grim + slurp via `sway/scripts/screenshot.sh` — `Print` = zone
+  (glisser) ou fenêtre (clic), `Shift+Print` = écran focus ; Échap annule
 - **Écrans** : nwg-displays (GUI, `$mod+p`) + kanshi (profils à chaud)
 - **Bluetooth** : blueman-manager (`$mod+Shift+b`)
 - **Fond d'écran** : swww (daemon) — sélecteur par output via rofi (`$mod+Shift+w`)
